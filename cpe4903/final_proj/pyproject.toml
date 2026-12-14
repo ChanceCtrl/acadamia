@@ -4,10 +4,16 @@ version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 authors = [
-    { name = "ChanceCtrl", email = "142356358+ChanceCtrl@users.noreply.github.com" }
+    { name = "ChanceCtrl", email = "142356358+ChanceCtrl@users.noreply.github.com" },
 ]
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "kaggle>=2.2.5",
+    "numpy>=2.5.3",
+    "opencv-python>=5.0.0.93",
+    "pandas>=3.0.6",
+    "tensorflow>=2.22.0",
+]
 
 [project.scripts]
 final-proj = "final_proj:main"
